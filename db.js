@@ -1,7 +1,7 @@
 const mongoose=require('mongoose');
 require('dotenv').config();
 
-mongoose.connect(process.env.MONGODB_LOCAL_URL);
+mongoose.connect('mongodb+srv://grandtable68_db_user:elevatecoders@cluster0.udvgvoe.mongodb.net/?appName=Cluster0');
 
 const db=mongoose.connection;
 
